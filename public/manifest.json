@@ -1,0 +1,22 @@
+{
+  "name": "BOLOS DA RHU",
+  "short_name": "BOLOS DA RHU",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#865d39",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/ccXn30Hg/bolos-rhuana.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://i.ibb.co/ccXn30Hg/bolos-rhuana.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
